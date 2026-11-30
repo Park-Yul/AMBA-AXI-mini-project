@@ -2,8 +2,8 @@
 
 module fnd_controller (
     input clk,
-    input reset,
-    input [13:0] fnd_in,
+    input i_rst_n,
+    input [7:0] fnd_in,
     output [3:0] fnd_com,
     output [7:0] fnd_data
 );
@@ -11,6 +11,9 @@ module fnd_controller (
     wire [3:0] bcd;
     wire [1:0] w_digit_sel;
     wire w_1khz;
+
+    // CL(assign)
+    assign reset = ~i_rst_n;
 
     // clk_div instantiation
     clk_div U_CLK_DIV (
@@ -111,7 +114,7 @@ module counter_4 (
 endmodule
 
 module digit_splitter (
-    input  [13:0] seg_data,
+    input  [7:0] seg_data,
     output [3:0] digit_1,
     output [3:0] digit_10,
     output [3:0] digit_100,

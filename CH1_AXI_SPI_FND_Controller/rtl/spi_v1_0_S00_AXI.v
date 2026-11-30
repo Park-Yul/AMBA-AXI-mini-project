@@ -194,10 +194,10 @@ module spi_v1_0_S00_AXI #(
                     spi_tdr[7:0] <= S_AXI_WDATA[7:0];
                     r_start      <= 1'b1;
                 end
-            end else if (slv_reg_rden) begin
-                if( axi_araddr[ADDR_LSB+OPT_MEM_ADDR_BITS:ADDR_LSB] == 2'h1) begin
-                    r_start <= 1'b1;
-                end
+            // end else if (slv_reg_rden) begin
+            //     if( axi_araddr[ADDR_LSB+OPT_MEM_ADDR_BITS:ADDR_LSB] == 2'h1) begin
+            //         r_start <= 1'b1;
+            //     end
             end else r_start <= 1'b0;
         end
     end
@@ -274,7 +274,7 @@ module spi_v1_0_S00_AXI #(
             axi_arready <= 1'b0;
             axi_araddr  <= 32'b0;
         end else begin
-            if (~axi_arready && S_AXI_ARVALID && i_done) begin
+            if (~axi_arready && S_AXI_ARVALID) begin
                 // indicates that the slave has acceped the valid read address
                 axi_arready <= 1'b1;
                 // Read address latching

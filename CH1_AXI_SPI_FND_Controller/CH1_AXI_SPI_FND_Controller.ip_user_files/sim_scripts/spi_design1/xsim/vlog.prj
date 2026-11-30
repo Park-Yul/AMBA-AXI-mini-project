@@ -1,0 +1,15 @@
+verilog xil_defaultlib --include "../../../../CH1_AXI_SPI_FND_Controller.gen/sources_1/bd/spi_design1/ipshared/ec67/hdl" --include "../../../../CH1_AXI_SPI_FND_Controller.gen/sources_1/bd/spi_design1/ipshared/d0f7" \
+"../../../bd/spi_design1/ip/spi_design1_lmb_bram_0/sim/spi_design1_lmb_bram_0.v" \
+"../../../bd/spi_design1/ip/spi_design1_xbar_0/sim/spi_design1_xbar_0.v" \
+"../../../bd/spi_design1/ip/spi_design1_microblaze_0_xlconcat_0/sim/spi_design1_microblaze_0_xlconcat_0.v" \
+"../../../bd/spi_design1/ip/spi_design1_clk_wiz_1_0/spi_design1_clk_wiz_1_0_clk_wiz.v" \
+"../../../bd/spi_design1/ip/spi_design1_clk_wiz_1_0/spi_design1_clk_wiz_1_0.v" \
+"../../../bd/spi_design1/ipshared/dec2/hdl/spi_v1_0_S00_AXI.v" \
+"../../../bd/spi_design1/ipshared/dec2/hdl/spi_v1_0.v" \
+"../../../bd/spi_design1/ip/spi_design1_spi_0_0/sim/spi_design1_spi_0_0.v" \
+"../../../bd/spi_design1/ip/spi_design1_spi_slave_wrapper_0_0/sim/spi_design1_spi_slave_wrapper_0_0.v" \
+"../../../bd/spi_design1/sim/spi_design1.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+nosort

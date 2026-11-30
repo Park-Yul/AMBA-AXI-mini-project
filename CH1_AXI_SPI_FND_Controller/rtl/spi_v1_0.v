@@ -13,10 +13,10 @@ module spi_v1_0 #(
     parameter integer C_S00_AXI_ADDR_WIDTH = 4
 ) (
     // Users to add ports here
-    output wire       o_sclk,
-    output wire       o_mosi,
-    input  wire       i_miso,
-    output wire       o_ss_n,
+    output wire o_sclk,
+    output wire o_mosi,
+    input  wire i_miso,
+    output wire o_ss_n,
     // User ports ends
     // Do not modify the ports beyond this line
 
@@ -57,7 +57,7 @@ module spi_v1_0 #(
     wire [7:0] w_rx_data;
     wire       w_busy;
     wire       w_done;
-    
+
     // my code end
 
 
@@ -103,21 +103,21 @@ module spi_v1_0 #(
     );
 
     // Add user logic here
-    spi U_SPI(
-    .i_clk(s00_axi_aclk),
-    .i_rst_n(s00_axi_aresetn),
-    // internal signals
-    .i_clk_div(w_clk_div),
-    .i_start(w_start),
-    .i_tx_data(w_tx_data),
-    .o_rx_data(w_rx_data),
-    .o_busy(w_busy),
-    .o_done(w_done),
-    // external signals
-    .o_sclk(o_sclk),
-    .o_mosi(o_mosi),
-    .i_miso(i_miso),
-    .o_ss_n(o_ss_n)
+    spi_master U_SPI_MASTER (
+        .i_clk(s00_axi_aclk),
+        .i_rst_n(s00_axi_aresetn),
+        // internal signals
+        .i_clk_div(w_clk_div),
+        .i_start(w_start),
+        .i_tx_data(w_tx_data),
+        .o_rx_data(w_rx_data),
+        .o_busy(w_busy),
+        .o_done(w_done),
+        // external signals
+        .o_sclk(o_sclk),
+        .o_mosi(o_mosi),
+        .i_miso(i_miso),
+        .o_ss_n(o_ss_n)
     );
     // User logic ends
 
@@ -125,7 +125,7 @@ endmodule
 
 
 // spi
-module spi (
+module spi_master (
     input  wire       i_clk,
     input  wire       i_rst_n,
     // internal signals
@@ -149,6 +149,8 @@ module spi (
     // tick signal
     reg r_half_tick;
     reg [7:0] r_half_tick_cnt;
+    // synchronizer
+    reg r_miso_z, r_miso_zz;
     // FSM
     reg [1:0] r_state;
     reg r_busy, r_done, r_sclk, r_mosi, r_ss_n;
@@ -159,7 +161,7 @@ module spi (
     reg [7:0] r_clk_div;
 
     // CL(assign)
-    assign o_rx_data = r_rx_shift_reg;
+    assign o_rx_data = r_rx_data;
     assign o_busy = r_busy;
     assign o_done = r_done;
     assign o_sclk = r_sclk;
@@ -185,6 +187,18 @@ module spi (
                 r_half_tick_cnt <= 0;
             end
         end
+    end
+
+    // SL(synchronizer)
+    always @(posedge i_clk or negedge i_rst_n) begin
+        if (!i_rst_n) begin
+            r_miso_z  <= 1'b1;
+            r_miso_zz <= 1'b1;
+        end else begin
+            r_miso_z  <= i_miso;
+            r_miso_zz <= r_miso_z;
+        end
+
     end
 
     // SL(FSM)

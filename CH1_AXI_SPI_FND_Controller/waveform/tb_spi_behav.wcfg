@@ -1,0 +1,651 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_spi_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_spi" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="10000108000fs"></ZoomStartTime>
+      <ZoomEndTime time="10000736001fs"></ZoomEndTime>
+      <Cursor1Time time="10000176500fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="210"></NameColumnWidth>
+      <ValueColumnWidth column_width="101"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="157" />
+   <wvobject type="divider" fp_name="divider68">
+      <obj_property name="label">tb signals</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/s00_axi_aclk" type="logic">
+      <obj_property name="ElementShortName">s00_axi_aclk</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_aclk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/s00_axi_aresetn" type="logic">
+      <obj_property name="ElementShortName">s00_axi_aresetn</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_aresetn</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/s00_axi_awaddr" type="array">
+      <obj_property name="ElementShortName">s00_axi_awaddr[3:0]</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_awaddr[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/s00_axi_awprot" type="array">
+      <obj_property name="ElementShortName">s00_axi_awprot[2:0]</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_awprot[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/s00_axi_awvalid" type="logic">
+      <obj_property name="ElementShortName">s00_axi_awvalid</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_awvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/s00_axi_awready" type="logic">
+      <obj_property name="ElementShortName">s00_axi_awready</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_awready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/s00_axi_wdata" type="array">
+      <obj_property name="ElementShortName">s00_axi_wdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_wdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/s00_axi_wstrb" type="array">
+      <obj_property name="ElementShortName">s00_axi_wstrb[3:0]</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_wstrb[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/s00_axi_wvalid" type="logic">
+      <obj_property name="ElementShortName">s00_axi_wvalid</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_wvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/s00_axi_wready" type="logic">
+      <obj_property name="ElementShortName">s00_axi_wready</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_wready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/s00_axi_bresp" type="array">
+      <obj_property name="ElementShortName">s00_axi_bresp[1:0]</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_bresp[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/s00_axi_bvalid" type="logic">
+      <obj_property name="ElementShortName">s00_axi_bvalid</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_bvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/s00_axi_bready" type="logic">
+      <obj_property name="ElementShortName">s00_axi_bready</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_bready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/i_clk" type="logic">
+      <obj_property name="ElementShortName">i_clk</obj_property>
+      <obj_property name="ObjectShortName">i_clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/i_rst_n" type="logic">
+      <obj_property name="ElementShortName">i_rst_n</obj_property>
+      <obj_property name="ObjectShortName">i_rst_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/o_fnd_com" type="array">
+      <obj_property name="ElementShortName">o_fnd_com[3:0]</obj_property>
+      <obj_property name="ObjectShortName">o_fnd_com[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/o_fnd_data" type="array">
+      <obj_property name="ElementShortName">o_fnd_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">o_fnd_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/w_sclk" type="logic">
+      <obj_property name="ElementShortName">w_sclk</obj_property>
+      <obj_property name="ObjectShortName">w_sclk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/w_mosi" type="logic">
+      <obj_property name="ElementShortName">w_mosi</obj_property>
+      <obj_property name="ObjectShortName">w_mosi</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/w_miso" type="logic">
+      <obj_property name="ElementShortName">w_miso</obj_property>
+      <obj_property name="ObjectShortName">w_miso</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/w_ss_n" type="logic">
+      <obj_property name="ElementShortName">w_ss_n</obj_property>
+      <obj_property name="ObjectShortName">w_ss_n</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider132">
+      <obj_property name="label">spi_v1_0_dut</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/o_sclk" type="logic">
+      <obj_property name="ElementShortName">o_sclk</obj_property>
+      <obj_property name="ObjectShortName">o_sclk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/o_mosi" type="logic">
+      <obj_property name="ElementShortName">o_mosi</obj_property>
+      <obj_property name="ObjectShortName">o_mosi</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/i_miso" type="logic">
+      <obj_property name="ElementShortName">i_miso</obj_property>
+      <obj_property name="ObjectShortName">i_miso</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/o_ss_n" type="logic">
+      <obj_property name="ElementShortName">o_ss_n</obj_property>
+      <obj_property name="ObjectShortName">o_ss_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/s00_axi_aclk" type="logic">
+      <obj_property name="ElementShortName">s00_axi_aclk</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_aclk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/s00_axi_aresetn" type="logic">
+      <obj_property name="ElementShortName">s00_axi_aresetn</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_aresetn</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/s00_axi_awaddr" type="array">
+      <obj_property name="ElementShortName">s00_axi_awaddr[3:0]</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_awaddr[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/s00_axi_awprot" type="array">
+      <obj_property name="ElementShortName">s00_axi_awprot[2:0]</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_awprot[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/s00_axi_awvalid" type="logic">
+      <obj_property name="ElementShortName">s00_axi_awvalid</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_awvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/s00_axi_awready" type="logic">
+      <obj_property name="ElementShortName">s00_axi_awready</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_awready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/s00_axi_wdata" type="array">
+      <obj_property name="ElementShortName">s00_axi_wdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_wdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/s00_axi_wstrb" type="array">
+      <obj_property name="ElementShortName">s00_axi_wstrb[3:0]</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_wstrb[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/s00_axi_wvalid" type="logic">
+      <obj_property name="ElementShortName">s00_axi_wvalid</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_wvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/s00_axi_wready" type="logic">
+      <obj_property name="ElementShortName">s00_axi_wready</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_wready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/s00_axi_bresp" type="array">
+      <obj_property name="ElementShortName">s00_axi_bresp[1:0]</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_bresp[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/s00_axi_bvalid" type="logic">
+      <obj_property name="ElementShortName">s00_axi_bvalid</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_bvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/s00_axi_bready" type="logic">
+      <obj_property name="ElementShortName">s00_axi_bready</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_bready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/w_clk_div" type="array">
+      <obj_property name="ElementShortName">w_clk_div[7:0]</obj_property>
+      <obj_property name="ObjectShortName">w_clk_div[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/w_start" type="logic">
+      <obj_property name="ElementShortName">w_start</obj_property>
+      <obj_property name="ObjectShortName">w_start</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/w_tx_data" type="array">
+      <obj_property name="ElementShortName">w_tx_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">w_tx_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/w_rx_data" type="array">
+      <obj_property name="ElementShortName">w_rx_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">w_rx_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/w_busy" type="logic">
+      <obj_property name="ElementShortName">w_busy</obj_property>
+      <obj_property name="ObjectShortName">w_busy</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/w_done" type="logic">
+      <obj_property name="ElementShortName">w_done</obj_property>
+      <obj_property name="ObjectShortName">w_done</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider162">
+      <obj_property name="label">U_SPI_V1_0_S00_AXI_inst</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_V1_0_S00_AXI_inst/axi_awaddr" type="array">
+      <obj_property name="ElementShortName">axi_awaddr[3:0]</obj_property>
+      <obj_property name="ObjectShortName">axi_awaddr[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_V1_0_S00_AXI_inst/axi_awready" type="logic">
+      <obj_property name="ElementShortName">axi_awready</obj_property>
+      <obj_property name="ObjectShortName">axi_awready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_V1_0_S00_AXI_inst/axi_wready" type="logic">
+      <obj_property name="ElementShortName">axi_wready</obj_property>
+      <obj_property name="ObjectShortName">axi_wready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_V1_0_S00_AXI_inst/axi_bresp" type="array">
+      <obj_property name="ElementShortName">axi_bresp[1:0]</obj_property>
+      <obj_property name="ObjectShortName">axi_bresp[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_V1_0_S00_AXI_inst/axi_bvalid" type="logic">
+      <obj_property name="ElementShortName">axi_bvalid</obj_property>
+      <obj_property name="ObjectShortName">axi_bvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_V1_0_S00_AXI_inst/axi_araddr" type="array">
+      <obj_property name="ElementShortName">axi_araddr[3:0]</obj_property>
+      <obj_property name="ObjectShortName">axi_araddr[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_V1_0_S00_AXI_inst/axi_arready" type="logic">
+      <obj_property name="ElementShortName">axi_arready</obj_property>
+      <obj_property name="ObjectShortName">axi_arready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_V1_0_S00_AXI_inst/axi_rdata" type="array">
+      <obj_property name="ElementShortName">axi_rdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">axi_rdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_V1_0_S00_AXI_inst/axi_rresp" type="array">
+      <obj_property name="ElementShortName">axi_rresp[1:0]</obj_property>
+      <obj_property name="ObjectShortName">axi_rresp[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_V1_0_S00_AXI_inst/axi_rvalid" type="logic">
+      <obj_property name="ElementShortName">axi_rvalid</obj_property>
+      <obj_property name="ObjectShortName">axi_rvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_V1_0_S00_AXI_inst/spi_sr" type="array">
+      <obj_property name="ElementShortName">spi_sr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">spi_sr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_V1_0_S00_AXI_inst/spi_tdr" type="array">
+      <obj_property name="ElementShortName">spi_tdr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">spi_tdr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_V1_0_S00_AXI_inst/r_start" type="logic">
+      <obj_property name="ElementShortName">r_start</obj_property>
+      <obj_property name="ObjectShortName">r_start</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_V1_0_S00_AXI_inst/spi_rdr" type="array">
+      <obj_property name="ElementShortName">spi_rdr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">spi_rdr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_V1_0_S00_AXI_inst/slv_reg_wren" type="logic">
+      <obj_property name="ElementShortName">slv_reg_wren</obj_property>
+      <obj_property name="ObjectShortName">slv_reg_wren</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_V1_0_S00_AXI_inst/spi_brr" type="array">
+      <obj_property name="ElementShortName">spi_brr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">spi_brr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_V1_0_S00_AXI_inst/o_clk_div" type="array">
+      <obj_property name="ElementShortName">o_clk_div[7:0]</obj_property>
+      <obj_property name="ObjectShortName">o_clk_div[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_V1_0_S00_AXI_inst/slv_reg_rden" type="logic">
+      <obj_property name="ElementShortName">slv_reg_rden</obj_property>
+      <obj_property name="ObjectShortName">slv_reg_rden</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_V1_0_S00_AXI_inst/reg_data_out" type="array">
+      <obj_property name="ElementShortName">reg_data_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">reg_data_out[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_V1_0_S00_AXI_inst/byte_index" type="array">
+      <obj_property name="ElementShortName">byte_index[31:0]</obj_property>
+      <obj_property name="ObjectShortName">byte_index[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_V1_0_S00_AXI_inst/aw_en" type="logic">
+      <obj_property name="ElementShortName">aw_en</obj_property>
+      <obj_property name="ObjectShortName">aw_en</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_V1_0_S00_AXI_inst/r_rx_flag" type="logic">
+      <obj_property name="ElementShortName">r_rx_flag</obj_property>
+      <obj_property name="ObjectShortName">r_rx_flag</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider79">
+      <obj_property name="label">U_SPI_MASTER</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_MASTER/i_clk" type="logic">
+      <obj_property name="ElementShortName">i_clk</obj_property>
+      <obj_property name="ObjectShortName">i_clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_MASTER/i_rst_n" type="logic">
+      <obj_property name="ElementShortName">i_rst_n</obj_property>
+      <obj_property name="ObjectShortName">i_rst_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_MASTER/i_clk_div" type="array">
+      <obj_property name="ElementShortName">i_clk_div[7:0]</obj_property>
+      <obj_property name="ObjectShortName">i_clk_div[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_MASTER/o_rx_data" type="array">
+      <obj_property name="ElementShortName">o_rx_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">o_rx_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_MASTER/o_busy" type="logic">
+      <obj_property name="ElementShortName">o_busy</obj_property>
+      <obj_property name="ObjectShortName">o_busy</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_MASTER/o_done" type="logic">
+      <obj_property name="ElementShortName">o_done</obj_property>
+      <obj_property name="ObjectShortName">o_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_MASTER/i_miso" type="logic">
+      <obj_property name="ElementShortName">i_miso</obj_property>
+      <obj_property name="ObjectShortName">i_miso</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_MASTER/r_half_tick_cnt" type="array">
+      <obj_property name="ElementShortName">r_half_tick_cnt[7:0]</obj_property>
+      <obj_property name="ObjectShortName">r_half_tick_cnt[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_MASTER/r_miso_z" type="logic">
+      <obj_property name="ElementShortName">r_miso_z</obj_property>
+      <obj_property name="ObjectShortName">r_miso_z</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_MASTER/r_bit_cnt" type="array">
+      <obj_property name="ElementShortName">r_bit_cnt[2:0]</obj_property>
+      <obj_property name="ObjectShortName">r_bit_cnt[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_MASTER/i_start" type="logic">
+      <obj_property name="ElementShortName">i_start</obj_property>
+      <obj_property name="ObjectShortName">i_start</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_MASTER/r_state" type="array">
+      <obj_property name="ElementShortName">r_state[1:0]</obj_property>
+      <obj_property name="ObjectShortName">r_state[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_MASTER/o_sclk" type="logic">
+      <obj_property name="ElementShortName">o_sclk</obj_property>
+      <obj_property name="ObjectShortName">o_sclk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_MASTER/r_half_tick" type="logic">
+      <obj_property name="ElementShortName">r_half_tick</obj_property>
+      <obj_property name="ObjectShortName">r_half_tick</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_MASTER/r_step" type="logic">
+      <obj_property name="ElementShortName">r_step</obj_property>
+      <obj_property name="ObjectShortName">r_step</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_MASTER/r_tx_shift_reg" type="array">
+      <obj_property name="ElementShortName">r_tx_shift_reg[7:0]</obj_property>
+      <obj_property name="ObjectShortName">r_tx_shift_reg[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_MASTER/o_mosi" type="logic">
+      <obj_property name="ElementShortName">o_mosi</obj_property>
+      <obj_property name="ObjectShortName">o_mosi</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_MASTER/r_rx_shift_reg" type="array">
+      <obj_property name="ElementShortName">r_rx_shift_reg[7:0]</obj_property>
+      <obj_property name="ObjectShortName">r_rx_shift_reg[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_MASTER/r_miso_zz" type="logic">
+      <obj_property name="ElementShortName">r_miso_zz</obj_property>
+      <obj_property name="ObjectShortName">r_miso_zz</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_MASTER/i_tx_data" type="array">
+      <obj_property name="ElementShortName">i_tx_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">i_tx_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_MASTER/r_clk_div" type="array">
+      <obj_property name="ElementShortName">r_clk_div[7:0]</obj_property>
+      <obj_property name="ObjectShortName">r_clk_div[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_MASTER/r_busy" type="logic">
+      <obj_property name="ElementShortName">r_busy</obj_property>
+      <obj_property name="ObjectShortName">r_busy</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_MASTER/r_done" type="logic">
+      <obj_property name="ElementShortName">r_done</obj_property>
+      <obj_property name="ObjectShortName">r_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_MASTER/r_sclk" type="logic">
+      <obj_property name="ElementShortName">r_sclk</obj_property>
+      <obj_property name="ObjectShortName">r_sclk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_MASTER/r_mosi" type="logic">
+      <obj_property name="ElementShortName">r_mosi</obj_property>
+      <obj_property name="ObjectShortName">r_mosi</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_MASTER/r_ss_n" type="logic">
+      <obj_property name="ElementShortName">r_ss_n</obj_property>
+      <obj_property name="ObjectShortName">r_ss_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_MASTER/r_rx_data" type="array">
+      <obj_property name="ElementShortName">r_rx_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">r_rx_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider112">
+      <obj_property name="label">spi_slave_wrapper_dut</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/i_clk" type="logic">
+      <obj_property name="ElementShortName">i_clk</obj_property>
+      <obj_property name="ObjectShortName">i_clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/i_rst_n" type="logic">
+      <obj_property name="ElementShortName">i_rst_n</obj_property>
+      <obj_property name="ObjectShortName">i_rst_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/i_sclk" type="logic">
+      <obj_property name="ElementShortName">i_sclk</obj_property>
+      <obj_property name="ObjectShortName">i_sclk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/i_mosi" type="logic">
+      <obj_property name="ElementShortName">i_mosi</obj_property>
+      <obj_property name="ObjectShortName">i_mosi</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/o_miso" type="logic">
+      <obj_property name="ElementShortName">o_miso</obj_property>
+      <obj_property name="ObjectShortName">o_miso</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/i_ss_n" type="logic">
+      <obj_property name="ElementShortName">i_ss_n</obj_property>
+      <obj_property name="ObjectShortName">i_ss_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/o_fnd_com" type="array">
+      <obj_property name="ElementShortName">o_fnd_com[3:0]</obj_property>
+      <obj_property name="ObjectShortName">o_fnd_com[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/o_fnd_data" type="array">
+      <obj_property name="ElementShortName">o_fnd_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">o_fnd_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/w_tx_data" type="array">
+      <obj_property name="ElementShortName">w_tx_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">w_tx_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/w_rx_data" type="array">
+      <obj_property name="ElementShortName">w_rx_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">w_rx_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/w_done" type="logic">
+      <obj_property name="ElementShortName">w_done</obj_property>
+      <obj_property name="ObjectShortName">w_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/w_fnd" type="array">
+      <obj_property name="ElementShortName">w_fnd[7:0]</obj_property>
+      <obj_property name="ObjectShortName">w_fnd[7:0]</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider125">
+      <obj_property name="label">U_SPI_SLAVE</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_SPI_SLAVE/i_clk" type="logic">
+      <obj_property name="ElementShortName">i_clk</obj_property>
+      <obj_property name="ObjectShortName">i_clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_MASTER/o_ss_n" type="logic">
+      <obj_property name="ElementShortName">o_ss_n</obj_property>
+      <obj_property name="ObjectShortName">o_ss_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_SPI_SLAVE/i_tx_data" type="array">
+      <obj_property name="ElementShortName">i_tx_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">i_tx_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_SPI_SLAVE/o_rx_data" type="array">
+      <obj_property name="ElementShortName">o_rx_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">o_rx_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_SPI_SLAVE/o_done" type="logic">
+      <obj_property name="ElementShortName">o_done</obj_property>
+      <obj_property name="ObjectShortName">o_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_SPI_SLAVE/i_sclk" type="logic">
+      <obj_property name="ElementShortName">i_sclk</obj_property>
+      <obj_property name="ObjectShortName">i_sclk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_SPI_SLAVE/i_mosi" type="logic">
+      <obj_property name="ElementShortName">i_mosi</obj_property>
+      <obj_property name="ObjectShortName">i_mosi</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_SPI_SLAVE/o_miso" type="logic">
+      <obj_property name="ElementShortName">o_miso</obj_property>
+      <obj_property name="ObjectShortName">o_miso</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_SPI_SLAVE/i_ss_n" type="logic">
+      <obj_property name="ElementShortName">i_ss_n</obj_property>
+      <obj_property name="ObjectShortName">i_ss_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_SPI_SLAVE/w_sclk_edge_rise" type="logic">
+      <obj_property name="ElementShortName">w_sclk_edge_rise</obj_property>
+      <obj_property name="ObjectShortName">w_sclk_edge_rise</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_SPI_SLAVE/w_sclk_edge_fall" type="logic">
+      <obj_property name="ElementShortName">w_sclk_edge_fall</obj_property>
+      <obj_property name="ObjectShortName">w_sclk_edge_fall</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_SPI_SLAVE/r_sclk_z" type="logic">
+      <obj_property name="ElementShortName">r_sclk_z</obj_property>
+      <obj_property name="ObjectShortName">r_sclk_z</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_SPI_SLAVE/r_sclk_zz" type="logic">
+      <obj_property name="ElementShortName">r_sclk_zz</obj_property>
+      <obj_property name="ObjectShortName">r_sclk_zz</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_SPI_SLAVE/r_mosi_z" type="logic">
+      <obj_property name="ElementShortName">r_mosi_z</obj_property>
+      <obj_property name="ObjectShortName">r_mosi_z</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_SPI_SLAVE/r_mosi_zz" type="logic">
+      <obj_property name="ElementShortName">r_mosi_zz</obj_property>
+      <obj_property name="ObjectShortName">r_mosi_zz</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_SPI_SLAVE/r_ss_n_z" type="logic">
+      <obj_property name="ElementShortName">r_ss_n_z</obj_property>
+      <obj_property name="ObjectShortName">r_ss_n_z</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_SPI_SLAVE/r_ss_n_zz" type="logic">
+      <obj_property name="ElementShortName">r_ss_n_zz</obj_property>
+      <obj_property name="ObjectShortName">r_ss_n_zz</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_SPI_SLAVE/r_state" type="array">
+      <obj_property name="ElementShortName">r_state[1:0]</obj_property>
+      <obj_property name="ObjectShortName">r_state[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_SPI_SLAVE/r_done" type="logic">
+      <obj_property name="ElementShortName">r_done</obj_property>
+      <obj_property name="ObjectShortName">r_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_SPI_SLAVE/r_miso" type="logic">
+      <obj_property name="ElementShortName">r_miso</obj_property>
+      <obj_property name="ObjectShortName">r_miso</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_SPI_SLAVE/r_tx_shift_reg" type="array">
+      <obj_property name="ElementShortName">r_tx_shift_reg[7:0]</obj_property>
+      <obj_property name="ObjectShortName">r_tx_shift_reg[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_SPI_SLAVE/r_rx_shift_reg" type="array">
+      <obj_property name="ElementShortName">r_rx_shift_reg[7:0]</obj_property>
+      <obj_property name="ObjectShortName">r_rx_shift_reg[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_SPI_SLAVE/r_bit_cnt" type="array">
+      <obj_property name="ElementShortName">r_bit_cnt[2:0]</obj_property>
+      <obj_property name="ObjectShortName">r_bit_cnt[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_SPI_SLAVE/r_rx_data" type="array">
+      <obj_property name="ElementShortName">r_rx_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">r_rx_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider154">
+      <obj_property name="label">U_FND_RESGISTER</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_FND_REGISTER/i_clk" type="logic">
+      <obj_property name="ElementShortName">i_clk</obj_property>
+      <obj_property name="ObjectShortName">i_clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_FND_REGISTER/i_rst_n" type="logic">
+      <obj_property name="ElementShortName">i_rst_n</obj_property>
+      <obj_property name="ObjectShortName">i_rst_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_FND_REGISTER/o_tx_data" type="array">
+      <obj_property name="ElementShortName">o_tx_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">o_tx_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_FND_REGISTER/i_rx_data" type="array">
+      <obj_property name="ElementShortName">i_rx_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">i_rx_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_FND_REGISTER/i_done" type="logic">
+      <obj_property name="ElementShortName">i_done</obj_property>
+      <obj_property name="ObjectShortName">i_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_FND_REGISTER/o_fnd" type="array">
+      <obj_property name="ElementShortName">o_fnd[7:0]</obj_property>
+      <obj_property name="ObjectShortName">o_fnd[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_FND_REGISTER/r_fnd_reg" type="array">
+      <obj_property name="ElementShortName">r_fnd_reg[7:0]</obj_property>
+      <obj_property name="ObjectShortName">r_fnd_reg[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_SPI_SLAVE/i_rst_n" type="logic">
+      <obj_property name="ElementShortName">i_rst_n</obj_property>
+      <obj_property name="ObjectShortName">i_rst_n</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider60">
+      <obj_property name="label">U_FND_CONTROLLER</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_FND_CONTROLLER/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_FND_CONTROLLER/reset" type="logic">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_FND_CONTROLLER/fnd_in" type="array">
+      <obj_property name="ElementShortName">fnd_in[7:0]</obj_property>
+      <obj_property name="ObjectShortName">fnd_in[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_FND_CONTROLLER/fnd_com" type="array">
+      <obj_property name="ElementShortName">fnd_com[3:0]</obj_property>
+      <obj_property name="ObjectShortName">fnd_com[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_FND_CONTROLLER/fnd_data" type="array">
+      <obj_property name="ElementShortName">fnd_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">fnd_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_FND_CONTROLLER/w_digit_1" type="array">
+      <obj_property name="ElementShortName">w_digit_1[3:0]</obj_property>
+      <obj_property name="ObjectShortName">w_digit_1[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_FND_CONTROLLER/w_digit_10" type="array">
+      <obj_property name="ElementShortName">w_digit_10[3:0]</obj_property>
+      <obj_property name="ObjectShortName">w_digit_10[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_FND_CONTROLLER/w_digit_100" type="array">
+      <obj_property name="ElementShortName">w_digit_100[3:0]</obj_property>
+      <obj_property name="ObjectShortName">w_digit_100[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_FND_CONTROLLER/w_digit_1000" type="array">
+      <obj_property name="ElementShortName">w_digit_1000[3:0]</obj_property>
+      <obj_property name="ObjectShortName">w_digit_1000[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_FND_CONTROLLER/bcd" type="array">
+      <obj_property name="ElementShortName">bcd[3:0]</obj_property>
+      <obj_property name="ObjectShortName">bcd[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_FND_CONTROLLER/w_digit_sel" type="array">
+      <obj_property name="ElementShortName">w_digit_sel[1:0]</obj_property>
+      <obj_property name="ObjectShortName">w_digit_sel[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_FND_CONTROLLER/w_1khz" type="logic">
+      <obj_property name="ElementShortName">w_1khz</obj_property>
+      <obj_property name="ObjectShortName">w_1khz</obj_property>
+   </wvobject>
+</wave_config>
