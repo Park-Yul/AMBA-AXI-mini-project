@@ -1,0 +1,32 @@
+/* include */
+#include "../spi/spi.h"
+
+/* define */
+
+/* typedef */
+
+/* variable declarations */
+
+/* variable definitions */
+uint32_t fnd_buf;
+
+/* function declarations */
+
+/* function definitions */
+void spi_init(void){
+	fnd_buf = 0;
+}
+
+void set_spi_num(uint32_t num){
+	fnd_buf = num;
+}
+
+uint32_t get_spi_num(void){
+	return fnd_buf;
+}
+
+	void SPI_Transmit(UART_TypeDef *uart, uint8_t data){
+		while(uart->SR & (1<<0));
+		uart->TDR = data;
+	}
+}

@@ -1,0 +1,19 @@
+/* include */
+#include "ap_main.h"
+
+/* define */
+
+/* typedef */
+
+/* variable declarations */
+
+/* variable definitions */
+
+/* function declarations */
+
+/* function definitions */
+int main(void){
+	while(1){
+		ap_main();
+	}
+}

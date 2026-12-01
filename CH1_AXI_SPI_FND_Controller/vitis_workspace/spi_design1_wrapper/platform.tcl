@@ -18,3 +18,11 @@ platform generate -domains
 platform active {spi_design1_wrapper}
 platform generate -quick
 platform generate
+platform config -updatehw {D:/github/AMBA-AXI-mini-project/CH1_AXI_SPI_FND_Controller/xsa/spi_design1_wrapper_2.xsa}
+platform generate -domains 
+platform active {spi_design1_wrapper}
+platform generate -domains 
+bsp reload
+catch {bsp regenerate}
+platform clean
+platform generate

@@ -1,0 +1,44 @@
+/* include */
+#include "ap_main.h"
+#include "service/display/display.h"
+
+/* define */
+
+/* typedef */
+
+/* variable declarations */
+
+/* variable definitions */
+static volatile bool uart_rx_flag;
+
+/* function declarations */
+static void ap_init(void);
+static void ap_task(void);
+
+/* function definitions */
+
+
+void ap_main(void){
+	ap_init();
+	while(1){
+		ap_task();
+	}
+}
+
+static void ap_init(void){
+	uart_rx_flag = false;
+	display_init();
+}
+
+static void ap_task(void){
+	if(uart_rx_flag){
+		display_ISR();
+
+	}
+}
+
+static void uart_rx_isr(void *callback_ref)
+{
+    (void)callback_ref;
+    uart_rx_flag = true;
+}

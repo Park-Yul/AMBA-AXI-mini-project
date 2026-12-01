@@ -1,0 +1,25 @@
+/* include */
+#include "display.h"
+#include "../../../driver/uart/uart.h"
+#include "../../../driver/spi/spi.h"
+
+/* define */
+
+/* typedef */
+
+/* variable declarations */
+
+/* variable definitions */
+
+/* function declarations */
+
+/* function definitions */
+void display_init(void){
+	uart_init();
+	fnd_init();
+}
+
+void display_ISR(void){
+
+}
+

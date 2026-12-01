@@ -1,0 +1,25 @@
+/* include */
+#include "ap_main.h"
+
+/* define */
+
+/* typedef */
+
+/* variable declarations */
+
+/* variable definitions */
+
+/* function declarations */
+static void ap_init(void);
+
+/* function definitions */
+void ap_main(void){
+	ap_init();
+	while(1){
+
+	}
+}
+
+static void ap_init(void){
+
+}

@@ -105,10 +105,10 @@
   "../../../bd/spi_design1/ip/spi_design1_axi_uartlite_0_0/sim/spi_design1_axi_uartlite_0_0.vhd" \
 -endlib
 -makelib ies_lib/xil_defaultlib \
+  "../../../bd/spi_design1/ip/spi_design1_spi_slave_wrapper_0_0/sim/spi_design1_spi_slave_wrapper_0_0.v" \
   "../../../bd/spi_design1/ipshared/dec2/hdl/spi_v1_0_S00_AXI.v" \
   "../../../bd/spi_design1/ipshared/dec2/hdl/spi_v1_0.v" \
   "../../../bd/spi_design1/ip/spi_design1_spi_0_0/sim/spi_design1_spi_0_0.v" \
-  "../../../bd/spi_design1/ip/spi_design1_spi_slave_wrapper_0_0/sim/spi_design1_spi_slave_wrapper_0_0.v" \
   "../../../bd/spi_design1/sim/spi_design1.v" \
 -endlib
 -makelib ies_lib/xil_defaultlib \

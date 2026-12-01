@@ -1,7 +1,7 @@
 //Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
-//Date        : Mon Nov 30 13:30:42 2026
+//Date        : Mon Nov 30 15:47:21 2026
 //Host        : DESKTOP-7CFQ9ND running 64-bit major release  (build 9200)
 //Command     : generate_target spi_design1.bd
 //Design      : spi_design1
@@ -978,6 +978,7 @@ module spi_design1
 
   wire axi_uartlite_0_UART_RxD;
   wire axi_uartlite_0_UART_TxD;
+  wire axi_uartlite_0_interrupt;
   wire clk_wiz_1_locked;
   wire i_miso_0_1;
   wire i_mosi_0_1;
@@ -1116,7 +1117,8 @@ module spi_design1
   assign sys_clock_1 = sys_clock;
   assign usb_uart_txd = axi_uartlite_0_UART_TxD;
   spi_design1_axi_uartlite_0_0 axi_uartlite_0
-       (.rx(axi_uartlite_0_UART_RxD),
+       (.interrupt(axi_uartlite_0_interrupt),
+        .rx(axi_uartlite_0_UART_RxD),
         .s_axi_aclk(microblaze_0_Clk),
         .s_axi_araddr(microblaze_0_axi_periph_M01_AXI_ARADDR[3:0]),
         .s_axi_aresetn(rst_clk_wiz_1_100M_peripheral_aresetn),
@@ -1300,10 +1302,10 @@ module spi_design1
         .M03_ARESETN(rst_clk_wiz_1_100M_peripheral_aresetn),
         .M03_AXI_arready(1'b0),
         .M03_AXI_awready(1'b0),
-        .M03_AXI_bresp({1'b0,1'b0}),
+        .M03_AXI_bresp(1'b0),
         .M03_AXI_bvalid(1'b0),
-        .M03_AXI_rdata({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
-        .M03_AXI_rresp({1'b0,1'b0}),
+        .M03_AXI_rdata(1'b0),
+        .M03_AXI_rresp(1'b0),
         .M03_AXI_rvalid(1'b0),
         .M03_AXI_wready(1'b0),
         .S00_ACLK(microblaze_0_Clk),
@@ -1350,7 +1352,7 @@ module spi_design1
         .LMB_Clk(microblaze_0_Clk),
         .SYS_Rst(rst_clk_wiz_1_100M_bus_struct_reset));
   spi_design1_microblaze_0_xlconcat_0 microblaze_0_xlconcat
-       (.In0(1'b0),
+       (.In0(axi_uartlite_0_interrupt),
         .In1(1'b0),
         .dout(microblaze_0_intr));
   spi_design1_rst_clk_wiz_1_100M_0 rst_clk_wiz_1_100M
@@ -1566,24 +1568,24 @@ module spi_design1_microblaze_0_axi_periph_0
   output M02_AXI_wvalid;
   input M03_ACLK;
   input M03_ARESETN;
-  output [31:0]M03_AXI_araddr;
-  output [2:0]M03_AXI_arprot;
+  output M03_AXI_araddr;
+  output M03_AXI_arprot;
   input M03_AXI_arready;
   output M03_AXI_arvalid;
-  output [31:0]M03_AXI_awaddr;
-  output [2:0]M03_AXI_awprot;
+  output M03_AXI_awaddr;
+  output M03_AXI_awprot;
   input M03_AXI_awready;
   output M03_AXI_awvalid;
   output M03_AXI_bready;
-  input [1:0]M03_AXI_bresp;
+  input M03_AXI_bresp;
   input M03_AXI_bvalid;
-  input [31:0]M03_AXI_rdata;
+  input M03_AXI_rdata;
   output M03_AXI_rready;
-  input [1:0]M03_AXI_rresp;
+  input M03_AXI_rresp;
   input M03_AXI_rvalid;
-  output [31:0]M03_AXI_wdata;
+  output M03_AXI_wdata;
   input M03_AXI_wready;
-  output [3:0]M03_AXI_wstrb;
+  output M03_AXI_wstrb;
   output M03_AXI_wvalid;
   input S00_ACLK;
   input S00_ARESETN;
@@ -1669,11 +1671,11 @@ module spi_design1_microblaze_0_axi_periph_0
   wire m03_couplers_to_microblaze_0_axi_periph_AWREADY;
   wire m03_couplers_to_microblaze_0_axi_periph_AWVALID;
   wire m03_couplers_to_microblaze_0_axi_periph_BREADY;
-  wire [1:0]m03_couplers_to_microblaze_0_axi_periph_BRESP;
+  wire m03_couplers_to_microblaze_0_axi_periph_BRESP;
   wire m03_couplers_to_microblaze_0_axi_periph_BVALID;
-  wire [31:0]m03_couplers_to_microblaze_0_axi_periph_RDATA;
+  wire m03_couplers_to_microblaze_0_axi_periph_RDATA;
   wire m03_couplers_to_microblaze_0_axi_periph_RREADY;
-  wire [1:0]m03_couplers_to_microblaze_0_axi_periph_RRESP;
+  wire m03_couplers_to_microblaze_0_axi_periph_RRESP;
   wire m03_couplers_to_microblaze_0_axi_periph_RVALID;
   wire m03_couplers_to_microblaze_0_axi_periph_WDATA;
   wire m03_couplers_to_microblaze_0_axi_periph_WREADY;
@@ -1823,16 +1825,16 @@ module spi_design1_microblaze_0_axi_periph_0
   assign M02_AXI_wdata[31:0] = m02_couplers_to_microblaze_0_axi_periph_WDATA;
   assign M02_AXI_wstrb[3:0] = m02_couplers_to_microblaze_0_axi_periph_WSTRB;
   assign M02_AXI_wvalid = m02_couplers_to_microblaze_0_axi_periph_WVALID;
-  assign M03_AXI_araddr[0] = m03_couplers_to_microblaze_0_axi_periph_ARADDR;
-  assign M03_AXI_arprot[0] = m03_couplers_to_microblaze_0_axi_periph_ARPROT;
+  assign M03_AXI_araddr = m03_couplers_to_microblaze_0_axi_periph_ARADDR;
+  assign M03_AXI_arprot = m03_couplers_to_microblaze_0_axi_periph_ARPROT;
   assign M03_AXI_arvalid = m03_couplers_to_microblaze_0_axi_periph_ARVALID;
-  assign M03_AXI_awaddr[0] = m03_couplers_to_microblaze_0_axi_periph_AWADDR;
-  assign M03_AXI_awprot[0] = m03_couplers_to_microblaze_0_axi_periph_AWPROT;
+  assign M03_AXI_awaddr = m03_couplers_to_microblaze_0_axi_periph_AWADDR;
+  assign M03_AXI_awprot = m03_couplers_to_microblaze_0_axi_periph_AWPROT;
   assign M03_AXI_awvalid = m03_couplers_to_microblaze_0_axi_periph_AWVALID;
   assign M03_AXI_bready = m03_couplers_to_microblaze_0_axi_periph_BREADY;
   assign M03_AXI_rready = m03_couplers_to_microblaze_0_axi_periph_RREADY;
-  assign M03_AXI_wdata[0] = m03_couplers_to_microblaze_0_axi_periph_WDATA;
-  assign M03_AXI_wstrb[0] = m03_couplers_to_microblaze_0_axi_periph_WSTRB;
+  assign M03_AXI_wdata = m03_couplers_to_microblaze_0_axi_periph_WDATA;
+  assign M03_AXI_wstrb = m03_couplers_to_microblaze_0_axi_periph_WSTRB;
   assign M03_AXI_wvalid = m03_couplers_to_microblaze_0_axi_periph_WVALID;
   assign S00_AXI_arready[0] = microblaze_0_axi_periph_to_s00_couplers_ARREADY;
   assign S00_AXI_awready[0] = microblaze_0_axi_periph_to_s00_couplers_AWREADY;
@@ -1868,10 +1870,10 @@ module spi_design1_microblaze_0_axi_periph_0
   assign m02_couplers_to_microblaze_0_axi_periph_WREADY = M02_AXI_wready;
   assign m03_couplers_to_microblaze_0_axi_periph_ARREADY = M03_AXI_arready;
   assign m03_couplers_to_microblaze_0_axi_periph_AWREADY = M03_AXI_awready;
-  assign m03_couplers_to_microblaze_0_axi_periph_BRESP = M03_AXI_bresp[1:0];
+  assign m03_couplers_to_microblaze_0_axi_periph_BRESP = M03_AXI_bresp;
   assign m03_couplers_to_microblaze_0_axi_periph_BVALID = M03_AXI_bvalid;
-  assign m03_couplers_to_microblaze_0_axi_periph_RDATA = M03_AXI_rdata[31:0];
-  assign m03_couplers_to_microblaze_0_axi_periph_RRESP = M03_AXI_rresp[1:0];
+  assign m03_couplers_to_microblaze_0_axi_periph_RDATA = M03_AXI_rdata;
+  assign m03_couplers_to_microblaze_0_axi_periph_RRESP = M03_AXI_rresp;
   assign m03_couplers_to_microblaze_0_axi_periph_RVALID = M03_AXI_rvalid;
   assign m03_couplers_to_microblaze_0_axi_periph_WREADY = M03_AXI_wready;
   assign microblaze_0_axi_periph_ACLK_net = ACLK;
@@ -2020,11 +2022,11 @@ module spi_design1_microblaze_0_axi_periph_0
         .M_AXI_awready(m03_couplers_to_microblaze_0_axi_periph_AWREADY),
         .M_AXI_awvalid(m03_couplers_to_microblaze_0_axi_periph_AWVALID),
         .M_AXI_bready(m03_couplers_to_microblaze_0_axi_periph_BREADY),
-        .M_AXI_bresp(m03_couplers_to_microblaze_0_axi_periph_BRESP[0]),
+        .M_AXI_bresp(m03_couplers_to_microblaze_0_axi_periph_BRESP),
         .M_AXI_bvalid(m03_couplers_to_microblaze_0_axi_periph_BVALID),
-        .M_AXI_rdata(m03_couplers_to_microblaze_0_axi_periph_RDATA[0]),
+        .M_AXI_rdata(m03_couplers_to_microblaze_0_axi_periph_RDATA),
         .M_AXI_rready(m03_couplers_to_microblaze_0_axi_periph_RREADY),
-        .M_AXI_rresp(m03_couplers_to_microblaze_0_axi_periph_RRESP[0]),
+        .M_AXI_rresp(m03_couplers_to_microblaze_0_axi_periph_RRESP),
         .M_AXI_rvalid(m03_couplers_to_microblaze_0_axi_periph_RVALID),
         .M_AXI_wdata(m03_couplers_to_microblaze_0_axi_periph_WDATA),
         .M_AXI_wready(m03_couplers_to_microblaze_0_axi_periph_WREADY),

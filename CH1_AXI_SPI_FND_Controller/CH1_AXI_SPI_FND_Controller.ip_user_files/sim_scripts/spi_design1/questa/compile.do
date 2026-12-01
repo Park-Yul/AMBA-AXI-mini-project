@@ -152,10 +152,10 @@ vcom -work xil_defaultlib  -93 \
 "../../../bd/spi_design1/ip/spi_design1_axi_uartlite_0_0/sim/spi_design1_axi_uartlite_0_0.vhd" \
 
 vlog -work xil_defaultlib  "+incdir+../../../../CH1_AXI_SPI_FND_Controller.gen/sources_1/bd/spi_design1/ipshared/ec67/hdl" "+incdir+../../../../CH1_AXI_SPI_FND_Controller.gen/sources_1/bd/spi_design1/ipshared/d0f7" \
+"../../../bd/spi_design1/ip/spi_design1_spi_slave_wrapper_0_0/sim/spi_design1_spi_slave_wrapper_0_0.v" \
 "../../../bd/spi_design1/ipshared/dec2/hdl/spi_v1_0_S00_AXI.v" \
 "../../../bd/spi_design1/ipshared/dec2/hdl/spi_v1_0.v" \
 "../../../bd/spi_design1/ip/spi_design1_spi_0_0/sim/spi_design1_spi_0_0.v" \
-"../../../bd/spi_design1/ip/spi_design1_spi_slave_wrapper_0_0/sim/spi_design1_spi_slave_wrapper_0_0.v" \
 "../../../bd/spi_design1/sim/spi_design1.v" \
 
 vlog -work xil_defaultlib \

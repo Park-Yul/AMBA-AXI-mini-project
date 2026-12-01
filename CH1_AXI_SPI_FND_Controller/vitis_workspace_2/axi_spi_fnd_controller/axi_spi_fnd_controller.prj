@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="ASCII"?>
+<sdkproject:SdkProject xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdkproject="http://www.xilinx.com/sdkproject" name="axi_spi_fnd_controller" location="D:/github/AMBA-AXI-mini-project/CH1_AXI_SPI_FND_Controller/vitis_workspace_2/axi_spi_fnd_controller" platform="D:/github/AMBA-AXI-mini-project/CH1_AXI_SPI_FND_Controller/vitis_workspace_2/spi_design1_wrapper_2/export/spi_design1_wrapper_2/spi_design1_wrapper_2.xpfm" platformUID="xilinx:basys3::0.0(custom)" systemProject="axi_spi_fnd_controller_system" sysConfig="spi_design1_wrapper_2" runtime="cpp" cpu="standalone_microblaze_0" cpuInstance="microblaze_0" os="standalone" mssSignature="9b431a6dc088f57ac0ee11e06204b436">
+  <configuration name="Debug" id="xilinx.gnu.mb.exe.debug.1203130635">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+    <lastBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <configuration name="Release" id="xilinx.gnu.mb.exe.release.748166187" dirty="true">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <template appTemplateName="empty_application"/>
+</sdkproject:SdkProject>

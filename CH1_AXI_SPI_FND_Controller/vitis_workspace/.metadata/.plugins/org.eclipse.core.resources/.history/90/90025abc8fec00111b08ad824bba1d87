@@ -1,0 +1,17 @@
+/* include */
+#include "uart.h"
+
+/* define */
+
+/* typedef */
+
+/* variable declarations */
+
+/* variable definitions */
+
+/* function declarations */
+
+/* function definitions */
+void uart_init(void){
+
+}

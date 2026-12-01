@@ -1,0 +1,35 @@
+/* include */
+#include "ap_main.h"
+#include "service/display/display.h"
+
+/* define */
+
+/* typedef */
+
+/* variable declarations */
+
+/* variable definitions */
+static bool uart_rx_flag = false;
+
+/* function declarations */
+static void ap_init(void);
+static void ap_task(void);
+
+/* function definitions */
+void
+
+void ap_main(void){
+	ap_init();
+	while(1){
+		ap_task();
+	}
+}
+
+static void ap_init(void){
+	uart_rx_flag = false;
+	display_init();
+}
+
+static void ap_task(void){
+
+}

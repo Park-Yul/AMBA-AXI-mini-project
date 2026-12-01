@@ -115,7 +115,6 @@ proc step_failed { step } {
 OPTRACE "impl_1" END { }
 }
 
-set_msg_config -id {HDL-1065} -limit 10000
 
 OPTRACE "impl_1" START { ROLLUP_1 }
 OPTRACE "Phase: Init Design" START { ROLLUP_AUTO }
@@ -134,8 +133,8 @@ OPTRACE "set parameters" START { }
   set_property webtalk.parent_dir D:/github/AMBA-AXI-mini-project/CH1_AXI_SPI_FND_Controller/CH1_AXI_SPI_FND_Controller.cache/wt [current_project]
   set_property parent.project_path D:/github/AMBA-AXI-mini-project/CH1_AXI_SPI_FND_Controller/CH1_AXI_SPI_FND_Controller.xpr [current_project]
   set_property ip_repo_paths {
-  d:/github/AMBA-AXI-mini-project/ip_repo/spi_1.0
-  d:/github/AMBA-AXI-mini-project/ip_repo/axi_template_1.0
+  D:/github/AMBA-AXI-mini-project/ip_repo/spi_1.0
+  D:/github/AMBA-AXI-mini-project/ip_repo/axi_template_1.0
   D:/github/AMBA-AXI-mini-project/ip_repo/gpio_1.0
   D:/github/AMBA-AXI-mini-project/ip_repo/myip_1.0
   D:/github/AMBA-AXI-mini-project/ip_repo/uart_1.0

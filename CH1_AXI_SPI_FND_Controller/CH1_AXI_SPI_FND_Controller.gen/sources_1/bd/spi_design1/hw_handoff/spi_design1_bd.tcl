@@ -350,6 +350,7 @@ proc create_root_design { parentCell } {
   connect_bd_intf_net -intf_net microblaze_0_interrupt [get_bd_intf_pins microblaze_0/INTERRUPT] [get_bd_intf_pins microblaze_0_axi_intc/interrupt]
 
   # Create port connections
+  connect_bd_net -net axi_uartlite_0_interrupt [get_bd_pins axi_uartlite_0/interrupt] [get_bd_pins microblaze_0_xlconcat/In0]
   connect_bd_net -net clk_wiz_1_locked [get_bd_pins clk_wiz_1/locked] [get_bd_pins rst_clk_wiz_1_100M/dcm_locked]
   connect_bd_net -net i_miso_0_1 [get_bd_ports i_miso] [get_bd_pins spi_0/i_miso]
   connect_bd_net -net i_mosi_0_1 [get_bd_ports i_mosi] [get_bd_pins spi_slave_wrapper_0/i_mosi]

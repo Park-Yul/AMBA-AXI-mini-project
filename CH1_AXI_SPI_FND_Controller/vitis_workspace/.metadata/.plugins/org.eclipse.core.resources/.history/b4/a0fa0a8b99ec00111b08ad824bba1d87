@@ -1,0 +1,31 @@
+/* include */
+#include "display.h"
+#include "../../../driver/uart/uart.h"
+#include "../../../driver/spi/spi.h"
+
+/* define */
+
+/* typedef */
+
+/* variable declarations */
+
+/* variable definitions */
+uint32_t shared_mem;
+
+/* function declarations */
+
+/* function definitions */
+void display_init(void){
+	shared_mem = 0;
+	uart_init();
+	spi_init();
+}
+
+void display_task(void){
+
+}
+
+void display_ISR(void){
+
+}
+

@@ -70,8 +70,6 @@ proc create_report { reportName command } {
   }
 }
 OPTRACE "synth_1" START { ROLLUP_AUTO }
-set_param chipscope.maxJobs 4
-set_msg_config -id {HDL-1065} -limit 10000
 OPTRACE "Creating in-memory project" START { }
 create_project -in_memory -part xc7a35tcpg236-1
 
@@ -101,7 +99,7 @@ OPTRACE "Adding files" START { }
 read_verilog -library xil_defaultlib {
   D:/github/AMBA-AXI-mini-project/CH1_AXI_SPI_FND_Controller/rtl/fnd_controller.v
   D:/github/AMBA-AXI-mini-project/CH1_AXI_SPI_FND_Controller/rtl/spi_slave.v
-  d:/github/AMBA-AXI-mini-project/CH1_AXI_SPI_FND_Controller/CH1_AXI_SPI_FND_Controller.gen/sources_1/bd/spi_design1/hdl/spi_design1_wrapper.v
+  D:/github/AMBA-AXI-mini-project/CH1_AXI_SPI_FND_Controller/CH1_AXI_SPI_FND_Controller.gen/sources_1/bd/spi_design1/hdl/spi_design1_wrapper.v
 }
 add_files D:/github/AMBA-AXI-mini-project/CH1_AXI_SPI_FND_Controller/CH1_AXI_SPI_FND_Controller.srcs/sources_1/bd/spi_design1/spi_design1.bd
 set_property used_in_implementation false [get_files -all d:/github/AMBA-AXI-mini-project/CH1_AXI_SPI_FND_Controller/CH1_AXI_SPI_FND_Controller.gen/sources_1/bd/spi_design1/ip/spi_design1_microblaze_0_0/spi_design1_microblaze_0_0.xdc]

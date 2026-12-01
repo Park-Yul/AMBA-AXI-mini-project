@@ -1,0 +1,25 @@
+/*
+ * uart.h
+ *
+ *  Created on: 2026. 11. 30.
+ *      Author: kccistc
+ */
+
+#ifndef SRC_DRIVER_UART_UART_H_
+#define SRC_DRIVER_UART_UART_H_
+
+/* include */
+#include <stdint.h>
+
+/* define */
+
+/* typedef */
+
+/* variable declarations */
+
+/* function declarations */
+void uart_init(void);
+void get_uart_num(void);
+uint32_t set_uart_num(void);
+
+#endif /* SRC_DRIVER_UART_UART_H_ */

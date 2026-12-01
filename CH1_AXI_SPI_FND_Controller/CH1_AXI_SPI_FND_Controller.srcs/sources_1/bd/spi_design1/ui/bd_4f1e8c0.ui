@@ -1,7 +1,7 @@
 {
    "ActiveEmotionalView":"Default View",
-   "Default View_ScaleFactor":"0.291082",
-   "Default View_TopLeft":"-594,-1470",
+   "Default View_ScaleFactor":"0.582164",
+   "Default View_TopLeft":"-715,371",
    "ExpandedHierarchyInLayout":"",
    "guistr":"# # String gsaved with Nlview 7.0r6  2020-01-29 bk=1.5227 VDI=41 GEI=36 GUI=JA:10.0 non-TLS
 #  -string -flagsOSRD
@@ -21,21 +21,21 @@ preplace portBus o_fnd_data -pg 1 -lvl 7 -x 2080 -y 120 -defaultsOSRD
 preplace inst microblaze_0 -pg 1 -lvl 4 -x 1120 -y 750 -defaultsOSRD
 preplace inst microblaze_0_local_memory -pg 1 -lvl 5 -x 1570 -y 760 -defaultsOSRD
 preplace inst microblaze_0_axi_periph -pg 1 -lvl 5 -x 1570 -y 300 -defaultsOSRD
-preplace inst microblaze_0_axi_intc -pg 1 -lvl 3 -x 730 -y 570 -defaultsOSRD
+preplace inst microblaze_0_axi_intc -pg 1 -lvl 3 -x 740 -y 570 -defaultsOSRD
 preplace inst microblaze_0_xlconcat -pg 1 -lvl 2 -x 410 -y 580 -defaultsOSRD
-preplace inst mdm_1 -pg 1 -lvl 3 -x 730 -y 750 -defaultsOSRD
+preplace inst mdm_1 -pg 1 -lvl 3 -x 740 -y 750 -defaultsOSRD
 preplace inst clk_wiz_1 -pg 1 -lvl 1 -x 110 -y 950 -defaultsOSRD
 preplace inst rst_clk_wiz_1_100M -pg 1 -lvl 2 -x 410 -y 920 -defaultsOSRD
 preplace inst axi_uartlite_0 -pg 1 -lvl 6 -x 1920 -y 510 -defaultsOSRD
 preplace inst spi_slave_wrapper_0 -pg 1 -lvl 6 -x 1920 -y 100 -defaultsOSRD
 preplace inst spi_0 -pg 1 -lvl 6 -x 1920 -y 350 -defaultsOSRD
 preplace netloc microblaze_0_intr 1 2 1 NJ 580
-preplace netloc microblaze_0_Clk 1 1 5 200 810 600 830 870 840 1370 90 1760
+preplace netloc microblaze_0_Clk 1 1 5 200 810 610 830 880 840 1370 90 1760
 preplace netloc clk_wiz_1_locked 1 1 1 N 960
-preplace netloc rst_clk_wiz_1_100M_mb_reset 1 2 2 590 840 860J
+preplace netloc rst_clk_wiz_1_100M_mb_reset 1 2 2 600 840 870J
 preplace netloc rst_clk_wiz_1_100M_bus_struct_reset 1 2 3 N 900 NJ 900 1390J
-preplace netloc rst_clk_wiz_1_100M_peripheral_aresetn 1 2 4 580 450 NJ 450 1390 490 1730
-preplace netloc mdm_1_debug_sys_rst 1 1 3 220 820 NJ 820 850
+preplace netloc rst_clk_wiz_1_100M_peripheral_aresetn 1 2 4 590 450 NJ 450 1390 490 1730
+preplace netloc mdm_1_debug_sys_rst 1 1 3 220 820 NJ 820 860
 preplace netloc sys_clock_1 1 0 1 NJ 960
 preplace netloc reset_1 1 0 2 10 1020 210
 preplace netloc i_miso_0_1 1 0 6 0J 460 NJ 460 NJ 460 NJ 460 1380J 480 1780J
@@ -48,16 +48,17 @@ preplace netloc i_ss_n_0_1 1 0 6 10J 120 NJ 120 NJ 120 NJ 120 NJ 120 1770J
 preplace netloc spi_slave_wrapper_0_o_fnd_com 1 6 1 NJ 100
 preplace netloc spi_slave_wrapper_0_o_fnd_data 1 6 1 NJ 120
 preplace netloc spi_slave_wrapper_0_o_miso 1 6 1 2050J 30n
+preplace netloc axi_uartlite_0_interrupt 1 1 6 200 800 580J 850 NJ 850 NJ 850 NJ 850 2050
+preplace netloc microblaze_0_intc_axi 1 2 4 620 680 860J 660 NJ 660 1720
+preplace netloc microblaze_0_interrupt 1 3 1 880 570n
+preplace netloc microblaze_0_debug 1 3 1 N 740
 preplace netloc microblaze_0_dlmb_1 1 4 1 N 730
 preplace netloc microblaze_0_ilmb_1 1 4 1 N 750
 preplace netloc microblaze_0_axi_dp 1 4 1 1360 180n
-preplace netloc microblaze_0_interrupt 1 3 1 870 570n
-preplace netloc microblaze_0_intc_axi 1 2 4 610 680 850J 660 NJ 660 1720
-preplace netloc microblaze_0_debug 1 3 1 N 740
-preplace netloc microblaze_0_axi_periph_M01_AXI 1 5 1 1750 290n
+preplace netloc axi_uartlite_0_UART 1 6 1 2050 480n
 preplace netloc microblaze_0_axi_periph_M02_AXI 1 5 1 1740 310n
-preplace netloc axi_uartlite_0_UART 1 6 1 N 480
-levelinfo -pg 1 -20 110 410 730 1120 1570 1920 2080
+preplace netloc microblaze_0_axi_periph_M01_AXI 1 5 1 1750 290n
+levelinfo -pg 1 -20 110 410 740 1120 1570 1920 2080
 pagesize -pg 1 -db -bbox -sgen -140 -40 2230 1030
 "
 }

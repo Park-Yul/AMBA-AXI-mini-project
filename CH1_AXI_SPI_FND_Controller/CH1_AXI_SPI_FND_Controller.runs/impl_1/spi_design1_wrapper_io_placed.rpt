@@ -1,7 +1,7 @@
 Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 -------------------------------------------------------------------------------------------------
 | Tool Version              : Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
-| Date                      : Mon Nov 30 13:33:54 2026
+| Date                      : Mon Nov 30 15:51:38 2026
 | Host                      : DESKTOP-7CFQ9ND running 64-bit major release  (build 9200)
 | Command                   : report_io -file spi_design1_wrapper_io_placed.rpt
 | Design                    : spi_design1_wrapper
