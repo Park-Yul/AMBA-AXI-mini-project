@@ -11,13 +11,13 @@
       </db_ref>
    </db_ref_list>
    <zoom_setting>
-      <ZoomStartTime time="10000108000fs"></ZoomStartTime>
-      <ZoomEndTime time="10000736001fs"></ZoomEndTime>
-      <Cursor1Time time="10000176500fs"></Cursor1Time>
+      <ZoomStartTime time="10000752000fs"></ZoomStartTime>
+      <ZoomEndTime time="10001432501fs"></ZoomEndTime>
+      <Cursor1Time time="10000985000fs"></Cursor1Time>
    </zoom_setting>
    <column_width_setting>
       <NameColumnWidth column_width="210"></NameColumnWidth>
-      <ValueColumnWidth column_width="101"></ValueColumnWidth>
+      <ValueColumnWidth column_width="97"></ValueColumnWidth>
    </column_width_setting>
    <WVObjectSize size="157" />
    <wvobject type="divider" fp_name="divider68">
@@ -456,6 +456,10 @@
       <obj_property name="ElementShortName">w_done</obj_property>
       <obj_property name="ObjectShortName">w_done</obj_property>
    </wvobject>
+   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_MASTER/o_ss_n" type="logic">
+      <obj_property name="ElementShortName">o_ss_n</obj_property>
+      <obj_property name="ObjectShortName">o_ss_n</obj_property>
+   </wvobject>
    <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/w_fnd" type="array">
       <obj_property name="ElementShortName">w_fnd[7:0]</obj_property>
       <obj_property name="ObjectShortName">w_fnd[7:0]</obj_property>
@@ -467,10 +471,6 @@
    <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_SPI_SLAVE/i_clk" type="logic">
       <obj_property name="ElementShortName">i_clk</obj_property>
       <obj_property name="ObjectShortName">i_clk</obj_property>
-   </wvobject>
-   <wvobject fp_name="/tb_spi/spi_v1_0_dut/U_SPI_MASTER/o_ss_n" type="logic">
-      <obj_property name="ElementShortName">o_ss_n</obj_property>
-      <obj_property name="ObjectShortName">o_ss_n</obj_property>
    </wvobject>
    <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_SPI_SLAVE/i_tx_data" type="array">
       <obj_property name="ElementShortName">i_tx_data[7:0]</obj_property>
@@ -496,10 +496,6 @@
       <obj_property name="ElementShortName">o_miso</obj_property>
       <obj_property name="ObjectShortName">o_miso</obj_property>
    </wvobject>
-   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_SPI_SLAVE/i_ss_n" type="logic">
-      <obj_property name="ElementShortName">i_ss_n</obj_property>
-      <obj_property name="ObjectShortName">i_ss_n</obj_property>
-   </wvobject>
    <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_SPI_SLAVE/w_sclk_edge_rise" type="logic">
       <obj_property name="ElementShortName">w_sclk_edge_rise</obj_property>
       <obj_property name="ObjectShortName">w_sclk_edge_rise</obj_property>
@@ -523,6 +519,10 @@
    <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_SPI_SLAVE/r_mosi_zz" type="logic">
       <obj_property name="ElementShortName">r_mosi_zz</obj_property>
       <obj_property name="ObjectShortName">r_mosi_zz</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_SPI_SLAVE/i_ss_n" type="logic">
+      <obj_property name="ElementShortName">i_ss_n</obj_property>
+      <obj_property name="ObjectShortName">i_ss_n</obj_property>
    </wvobject>
    <wvobject fp_name="/tb_spi/spi_slave_wrapper_dut/U_SPI_SLAVE/r_ss_n_z" type="logic">
       <obj_property name="ElementShortName">r_ss_n_z</obj_property>
